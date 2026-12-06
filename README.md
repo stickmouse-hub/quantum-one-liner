@@ -19,7 +19,7 @@ A small deterministic program. It writes one line to `/output/entry.txt`:
 node main.ts
 ```
 
-- **Output:** `/output/entry.txt` — one line, 108 characters, inside the 1–280 gate.
+- **Output:** `/output/entry.txt` — one line, 98 characters, inside the 1–280 gate.
 - **Deterministic:** constant output, no randomness, no clock, no network.
 
 ## Files
